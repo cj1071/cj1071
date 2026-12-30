@@ -77,5 +77,5 @@
 </div>
 
 <!--RECENT_ACTIVITY:start-->
-- ⭐ [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search): Starred the repository
+- ⭐ [KettuAI/Kettu](https://github.com/KettuAI/Kettu): Starred the repository
 <!--RECENT_ACTIVITY:end-->
